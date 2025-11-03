@@ -1,0 +1,17 @@
+# Ignorar todo el prefijo de Wine
+re/drive_c/
+
+# También podemos ignorar las otras carpetas 're' por si acaso
+re/cache/
+re/dosdevices/
+
+# Y los archivos com* que vimos en la captura anterior
+com1
+com2
+com3
+com4
+com5
+com6
+
+# Archivos del editor
+.vscode/
